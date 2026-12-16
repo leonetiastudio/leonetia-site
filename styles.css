@@ -16,7 +16,7 @@ h1,h2{font-family:var(--serif);font-weight:560;line-height:1.04;letter-spacing:-
 h1{font-size:clamp(2.7rem,6.2vw,5.2rem)}h2{font-size:clamp(2rem,4.2vw,3.4rem)}h3{font-family:var(--grot);line-height:1.25}
 .lead{font-size:clamp(1.08rem,1.6vw,1.3rem);color:var(--muted);max-width:38rem}.actions{display:flex;flex-wrap:wrap;gap:1rem;margin:2rem 0}
 .hero-points{list-style:none;padding:1.2rem 0 0;margin:0;border-top:1px solid var(--line);display:grid;gap:.4rem;font-family:var(--grot);font-size:.95rem}.hero-points li::before{content:"✦ ";color:var(--green)}
-.hero-media{margin:0}.hero-media img{border-radius:4px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:18px 18px 0 var(--sage)}
+.hero-media{margin:0}.hero-media img,.hero-media video{border-radius:4px;aspect-ratio:4/5;object-fit:cover;width:100%;display:block;background:var(--ink);box-shadow:18px 18px 0 var(--sage)}
 .hero-media figcaption{font-family:var(--grot);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;padding-top:.9rem;color:var(--muted)}
 .section{max-width:var(--max);margin:auto;padding:clamp(3.5rem,7vw,6rem) clamp(1.2rem,4vw,3rem)}
 .section-head{max-width:46rem;margin-bottom:3rem}.section-head p{color:var(--muted)}
@@ -83,8 +83,8 @@ h1{font-size:clamp(2.7rem,6.2vw,5.2rem)}h2{font-size:clamp(2rem,4.2vw,3.4rem)}h3
 .reveal.in{opacity:1;transform:none}
 .card,.show-item{transition:transform .35s ease,background .3s ease,box-shadow .35s ease}
 .card:hover,.show-item:hover{transform:translateY(-6px)}
-.chip[data-group="giro"]{display:inline-flex;flex-direction:column;align-items:center;gap:.45rem;border-radius:14px;padding:.55rem .55rem .7rem;width:104px;text-align:center}
-.chip[data-group="giro"] img{width:92px;height:72px;object-fit:cover;border-radius:9px}
+.chip[data-group="giro"]{display:inline-flex;flex-direction:column;align-items:center;gap:.35rem;border-radius:12px;padding:.4rem .4rem .55rem;width:84px;text-align:center;font-size:.85rem}
+.chip[data-group="giro"] img{width:64px;height:48px;object-fit:cover;border-radius:8px}
 .chip[data-group="giro"][aria-pressed="true"]{box-shadow:0 7px 0 var(--lime)}
 .steps{list-style:none;padding:0;margin:0}
 .steps li{display:grid;gap:.55rem;align-content:start}
@@ -97,7 +97,7 @@ h1{font-size:clamp(2.7rem,6.2vw,5.2rem)}h2{font-size:clamp(2rem,4.2vw,3.4rem)}h3
 /* Personajes 3D plasticosos: bloque persuasivo */
 .persuasion{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
 .persuasion-media{margin:0}
-.persuasion-media img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;box-shadow:18px 18px 0 var(--sage)}
+.persuasion-media img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;box-shadow:18px 18px 0 var(--sage)}.persuasion-media video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--ink);border-radius:6px;box-shadow:18px 18px 0 var(--sage)}
 .persuasion-copy h2{margin:.4rem 0 1rem}
 .persuasion-copy p{color:var(--muted);max-width:34rem}
 .persuasion-copy .btn{margin-top:1.2rem}
