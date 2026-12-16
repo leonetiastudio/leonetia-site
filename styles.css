@@ -103,3 +103,8 @@ h1{font-size:clamp(2.7rem,6.2vw,5.2rem)}h2{font-size:clamp(2rem,4.2vw,3.4rem)}h3
 .persuasion-copy p{color:var(--muted);max-width:34rem}
 .persuasion-copy .btn{margin-top:1.2rem}
 @media(max-width:900px){.persuasion{grid-template-columns:1fr}}
+
+/* Etiquetas demo contenidas en su tarjeta */
+.chip[data-group="giro"]{font-size:.66rem;padding:.4rem .25rem .55rem;overflow:hidden}.chip[data-group="giro"] span{max-width:100%;overflow-wrap:anywhere}
+
+
