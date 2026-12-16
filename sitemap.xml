@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://leonetia.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/paginas-web/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/paginas-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/paginas-web/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/sistemas-para-negocios/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/sistemas-para-negocios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/business-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/sistemas-para-negocios/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/video-y-redes/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/stands-cdmx/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/promocionales-cdmx/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/contacto/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/paginas-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/paginas-web/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/business-systems/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/sistemas-para-negocios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/business-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/sistemas-para-negocios/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/contacto/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
