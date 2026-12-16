@@ -42,3 +42,15 @@ if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduc
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.1});
  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 }else{document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in"));}
+
+// v3.1: hero que se arma palabra por palabra + reveal escalonado + parallax sutil
+(function(){
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const h=document.querySelector("h1.assemble");
+ if(h&&!reduced){const words=h.textContent.trim().split(/\s+/);h.setAttribute("aria-label",h.textContent.trim());h.innerHTML=words.map((w,i)=>'<span class="w" style="--i:'+i+'" aria-hidden="true">'+w+"</span>").join(" ");}
+ document.querySelectorAll(".cards,.showcase,.steps").forEach(g=>{[...g.children].forEach((c,i)=>c.style.setProperty("--d",(i%6)*90+"ms"));});
+ if(!reduced&&matchMedia("(pointer:fine)").matches){
+  const media=document.querySelector(".hero-media img");
+  if(media){let tick=false;addEventListener("scroll",()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const y=Math.min(scrollY,600);media.style.transform="translateY("+(y*.045)+"px) scale(1.03)";tick=false;});},{passive:true});}
+ }
+})();
