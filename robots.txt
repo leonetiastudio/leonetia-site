@@ -1,0 +1,36 @@
+# Leonetia — rastreo permitido, incluidos buscadores y asistentes de IA (GEO).
+# Cotizador interno fuera del rastreo. /acceso.html lleva noindex en su HTML y debe poder rastrearse para que Google lo lea y lo saque del índice.
+
+User-agent: *
+Allow: /
+Disallow: /cotizador.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /cotizador.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /cotizador.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /cotizador.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /cotizador.html
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /cotizador.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /cotizador.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /cotizador.html
+
+Sitemap: https://leonetia.com/sitemap.xml
