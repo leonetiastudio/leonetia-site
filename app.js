@@ -16,12 +16,40 @@ const GIROS=EN?{
 };
 const ESTILOS=EN?{editorial:"Editorial",premium:"Dark premium",brutal:"Brutalist",minimal:"Light minimal",colorido:"Colorful",corporativo:"Corporate"}:{editorial:"Editorial",premium:"Premium oscuro",brutal:"Brutalista",minimal:"Minimal claro",colorido:"Colorido",corporativo:"Corporativo"};
 const OBJETIVOS=EN?{whatsapp:"Quote on WhatsApp",reservas:"Book now",cotizaciones:"Request a quote"}:{whatsapp:"Cotizar por WhatsApp",reservas:"Reservar ahora",cotizaciones:"Pedir cotización"};
-const state={giro:"remodelaciones",estilo:"editorial",objetivo:"whatsapp",nombre:""};
+
+// Paletas curadas de la demo: cada estilo trae una recomendada y el visitante puede cambiarla
+const PALETAS={
+ leonetia:{label:EN?"Leonetia green":"Verde Leonetia",bg:"#F7F3EA",ink:"#1F3D37",accent:"#D8FF68",accentInk:"#1F3D37",card:"#FFFAF0"},
+ bosque:{label:EN?"Dark forest":"Bosque oscuro",bg:"#12261F",ink:"#F7F3EA",accent:"#D8FF68",accentInk:"#12261F",card:"#1B352B"},
+ oceano:{label:EN?"Ocean":"Océano",bg:"#EAF4F8",ink:"#0C3550",accent:"#0E7C86",accentInk:"#FFFFFF",card:"#FFFFFF"},
+ coral:{label:"Coral",bg:"#FFF1E8",ink:"#4A1F16",accent:"#FF6B4A",accentInk:"#FFFFFF",card:"#FFFFFF"},
+ violeta:{label:EN?"Violet":"Violeta",bg:"#F1EAFE",ink:"#33135E",accent:"#7C3AED",accentInk:"#FFFFFF",card:"#FFFFFF"},
+ dorado:{label:EN?"Dark gold":"Dorado oscuro",bg:"#17130C",ink:"#F5EAD2",accent:"#D9A441",accentInk:"#17130C",card:"#241C10"},
+ rosa:{label:EN?"Pink":"Rosa",bg:"#FFF0F5",ink:"#571C36",accent:"#E84393",accentInk:"#FFFFFF",card:"#FFFFFF"},
+ azul:{label:EN?"Corporate blue":"Azul corporativo",bg:"#EEF2F7",ink:"#16324F",accent:"#2563EB",accentInk:"#FFFFFF",card:"#FFFFFF"},
+ terracota:{label:EN?"Terracotta":"Terracota",bg:"#F7EDE3",ink:"#4A2A18",accent:"#C05621",accentInk:"#FFFFFF",card:"#FFFAF3"},
+ lima:{label:EN?"Lime brutal":"Lima brutal",bg:"#D8FF68",ink:"#111111",accent:"#111111",accentInk:"#D8FF68",card:"#FFFFFF"},
+ grafito:{label:EN?"Graphite":"Grafito",bg:"#F4F4F2",ink:"#181818",accent:"#181818",accentInk:"#FFFFFF",card:"#FFFFFF"}
+};
+const PALETA_POR_ESTILO={editorial:"leonetia",premium:"bosque",brutal:"lima",minimal:"grafito",colorido:"violeta",corporativo:"azul"};
+function hexRgb(h){return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16));}
+function mix(h,target,t){const a=hexRgb(h),b=hexRgb(target);return "#"+a.map((v,i)=>Math.round(v+(b[i]-v)*t).toString(16).padStart(2,"0")).join("").toUpperCase();}
+function luminance(h){const [r,g,b]=hexRgb(h).map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4);});return .2126*r+.7152*g+.0722*b;}
+function paletaActiva(){
+ if(state.paleta!=="personalizado")return PALETAS[state.paleta];
+ const c=state.color.toUpperCase();
+ return {label:(EN?"Custom ":"Personalizado ")+c,bg:mix(c,"#FFFFFF",.9),ink:mix(c,"#000000",.55),accent:c,accentInk:luminance(c)>.35?"#111111":"#FFFFFF",card:"#FFFFFF"};
+}
+const state={giro:"remodelaciones",estilo:"editorial",objetivo:"whatsapp",nombre:"",paleta:"leonetia",color:"#2F5A50"};
 function slug(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"").slice(0,24)||"tunegocio";}
 function render(){
  const g=GIROS[state.giro],nombre=state.nombre.trim()||g.nombre,mini=document.getElementById("mini");
  if(!mini)return;
  mini.dataset.style=state.estilo;
+ const pal=paletaActiva();
+ mini.style.setProperty("--mini-bg",pal.bg);mini.style.setProperty("--mini-ink",pal.ink);
+ mini.style.setProperty("--mini-accent",pal.accent);mini.style.setProperty("--mini-accent-ink",pal.accentInk);
+ mini.style.setProperty("--mini-card",pal.card);
  document.getElementById("miniName").textContent=nombre;
  document.getElementById("miniTag").textContent=g.tag;
  document.getElementById("miniH").textContent=g.h;
@@ -29,13 +57,20 @@ function render(){
  document.getElementById("miniUrl").textContent=slug(nombre)+(EN?".com":".mx");
  const cta=document.getElementById("miniCta");
  cta.textContent=OBJETIVOS[state.objetivo];
- const msg=EN?("Hi Leonetia, I want a website like the demo: industry "+g.label+", style "+ESTILOS[state.estilo]+", goal "+OBJETIVOS[state.objetivo]+", business "+nombre+"."):("Hola Leonetia, quiero una página como la demo: giro "+g.label+", estilo "+ESTILOS[state.estilo]+", objetivo "+OBJETIVOS[state.objetivo]+", negocio "+nombre+".");
+ const colores=pal.label+" ("+pal.bg+" / "+pal.ink+" / "+pal.accent+")";
+ const msg=EN?("Hi Leonetia, I want a website like the demo: industry "+g.label+", style "+ESTILOS[state.estilo]+", colors "+colores+", goal "+OBJETIVOS[state.objetivo]+", business "+nombre+"."):("Hola Leonetia, quiero una página como la demo: giro "+g.label+", estilo "+ESTILOS[state.estilo]+", colores "+colores+", objetivo "+OBJETIVOS[state.objetivo]+", negocio "+nombre+".");
  cta.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
  const demoCta=document.getElementById("demoCta");if(demoCta)demoCta.href=cta.href;
  document.getElementById("miniCards").innerHTML=g.cards.map(c=>'<div class="mini-card"><strong>'+c[0]+"</strong><p>"+c[1]+"</p></div>").join("");
  document.querySelectorAll("[data-group]").forEach(b=>b.setAttribute("aria-pressed",String(state[b.dataset.group]===b.dataset.value)));
+ document.querySelectorAll("[data-palette]").forEach(b=>b.setAttribute("aria-pressed",String(state.paleta===b.dataset.palette)));
 }
-document.querySelectorAll("[data-group]").forEach(b=>b.addEventListener("click",()=>{state[b.dataset.group]=b.dataset.value;render();}));
+const paletteBox=document.getElementById("paletteChips");
+if(paletteBox){paletteBox.innerHTML=Object.entries(PALETAS).map(([k,pal])=>'<button type="button" class="chip chip-palette" data-palette="'+k+'" aria-pressed="false"><span class="swatches" aria-hidden="true"><i style="background:'+pal.bg+'"></i><i style="background:'+pal.ink+'"></i><i style="background:'+pal.accent+'"></i></span>'+pal.label+"</button>").join("");
+ paletteBox.querySelectorAll("[data-palette]").forEach(b=>b.addEventListener("click",()=>{state.paleta=b.dataset.palette;render();}));}
+const customColor=document.getElementById("customColor");
+if(customColor)customColor.addEventListener("input",e=>{state.color=e.target.value;state.paleta="personalizado";const out=document.getElementById("customColorHex");if(out)out.textContent=e.target.value.toUpperCase();render();});
+document.querySelectorAll("[data-group]").forEach(b=>b.addEventListener("click",()=>{state[b.dataset.group]=b.dataset.value;if(b.dataset.group==="estilo"&&state.paleta!=="personalizado")state.paleta=PALETA_POR_ESTILO[state.estilo];render();}));
 const ni=document.getElementById("bizName");if(ni)ni.addEventListener("input",e=>{state.nombre=e.target.value;render();});
 render();
 if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
@@ -66,4 +101,20 @@ if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduc
  });},{threshold:.35});
  document.querySelectorAll("video[data-video-lazy]").forEach(function(v){io.observe(v);});
  document.addEventListener("visibilitychange",function(){if(document.hidden)document.querySelectorAll("video[data-video-lazy]").forEach(function(v){v.pause();});});
+})();
+
+
+// Títulos transformer: letras que llegan de atrás hacia enfrente al hacer scroll
+(function(){
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const titles=[...document.querySelectorAll("main h2:not(.related-title)")].filter(h=>h.textContent.trim().length>2);
+ if(reduced||!("IntersectionObserver" in window))return;
+ titles.forEach(h=>{
+  const text=h.textContent.trim().replace(/\s+/g," ");
+  h.setAttribute("aria-label",text);h.classList.add("t-title");if(h.id==="demo-title")h.classList.add("t-star");
+  let i=0;
+  h.innerHTML=text.split(" ").map(word=>'<span class="t-word" aria-hidden="true">'+[...word].map(ch=>'<span class="t-l" style="--i:'+(i++)+'">'+ch+"</span>").join("")+"</span>").join(" ");
+ });
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.35,rootMargin:"0px 0px -8% 0px"});
+ titles.forEach(h=>io.observe(h));
 })();

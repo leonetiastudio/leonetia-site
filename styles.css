@@ -104,7 +104,42 @@ h1{font-size:clamp(2.7rem,6.2vw,5.2rem)}h2{font-size:clamp(2rem,4.2vw,3.4rem)}h3
 .persuasion-copy .btn{margin-top:1.2rem}
 @media(max-width:900px){.persuasion{grid-template-columns:1fr}}
 
-/* Etiquetas demo contenidas en su tarjeta */
-.chip[data-group="giro"]{font-size:.66rem;padding:.4rem .25rem .55rem;overflow:hidden}.chip[data-group="giro"] span{max-width:100%;overflow-wrap:anywhere}
+/* Demo: selector de colores/paletas en vivo */
+.mini{background:var(--mini-bg,#F7F3EA);color:var(--mini-ink,#1F3D37);transition:background .45s ease,color .45s ease}
+.mini .mini-cta{background:var(--mini-accent,#D8FF68)!important;color:var(--mini-accent-ink,#1F3D37)!important;transition:background .45s ease,color .45s ease,transform .2s ease}
+.mini .mini-cta:hover{transform:translateY(-2px)}
+.mini-card{background:var(--mini-card,#FFFAF0);transition:background .45s ease}
+.mini-tag{background:var(--mini-accent,#D8FF68);color:var(--mini-accent-ink,#1F3D37);border-radius:99px;padding:.28rem .8rem;display:inline-block;transition:background .45s ease,color .45s ease}
+.chip-palette{display:inline-flex;align-items:center;gap:.55rem}
+.swatches{display:inline-flex}
+.swatches i{width:16px;height:16px;border-radius:50%;border:1.5px solid #1f3d3755;margin-left:-5px}
+.swatches i:first-child{margin-left:0}
+.custom-color{display:flex;align-items:center;gap:.8rem;margin-top:.9rem;font-family:var(--grot);font-weight:600;font-size:.92rem;cursor:pointer}
+.custom-color input[type="color"]{width:52px;height:38px;border:1.5px solid var(--ink);border-radius:10px;background:transparent;padding:2px;cursor:pointer}
+.custom-color output{font-family:var(--grot);font-size:.85rem;letter-spacing:.06em;color:var(--muted)}
 
+/* Títulos transformer al scroll: letras de atrás hacia enfrente */
+.t-title{perspective:900px}
+.t-word{display:inline-block;white-space:nowrap}
+.t-l{display:inline-block;opacity:0;transform:translateZ(-260px) rotateX(72deg) translateY(.35em);filter:blur(6px);transform-origin:50% 100%;will-change:transform,opacity}
+.t-title.in .t-l{animation:tIn .8s cubic-bezier(.16,1.15,.3,1) forwards;animation-delay:calc(var(--i)*22ms)}
+@keyframes tIn{55%{opacity:1;transform:translateZ(26px) rotateX(-9deg) translateY(-.04em);filter:blur(0)}100%{opacity:1;transform:none;filter:none}}
+/* Título estrella de la demo: efecto más apantallador */
+.t-star{perspective:700px}
+.t-star .t-l{transform:translateZ(-560px) rotateX(88deg) translateY(.6em) scale(1.7);filter:blur(12px)}
+.t-star.in .t-l{animation:tStar 1.05s cubic-bezier(.16,1.25,.3,1) forwards;animation-delay:calc(var(--i)*34ms)}
+@keyframes tStar{50%{opacity:1;transform:translateZ(64px) rotateX(-14deg) translateY(-.09em) scale(1.08);filter:blur(0)}75%{transform:translateZ(-14px) rotateX(5deg)}100%{opacity:1;transform:none;filter:none}}
+@media(prefers-reduced-motion:reduce){.t-l{opacity:1;transform:none;filter:none;animation:none!important}}
 
+/* Mejoras seguras de visualización/desempeño */
+html{overflow-x:clip}
+body{overflow-x:clip}
+h1,h2{text-wrap:balance}
+::selection{background:var(--lime);color:var(--ink)}
+.chip:active,.btn:active{transform:scale(.97)}
+.card:hover{box-shadow:0 18px 34px #1f3d3718}
+@supports(animation-timeline:scroll()){
+ body::before{content:"";position:fixed;top:0;left:0;height:4px;width:100%;background:var(--lime);transform-origin:0 50%;transform:scaleX(0);z-index:80;animation:scrollBar linear both;animation-timeline:scroll(root)}
+ @keyframes scrollBar{to{transform:scaleX(1)}}
+}
+@media(prefers-reduced-motion:reduce){body::before{animation:none;transform:scaleX(0)}}
