@@ -90,19 +90,38 @@ if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduc
  }
 })();
 
-// Video ligero: carga diferida, pausa fuera de pantalla, reduced-motion/saveData solo poster
+// Video ligero iPad/iPhone/Android: src directo en <video> (Safari iOS falla con <source data-src> dinámico),
+// muted forzado por propiedad, autoplay con reintentos y botón tap si el navegador lo bloquea.
 (function(){
  var reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
  var saveData=navigator.connection&&navigator.connection.saveData;
- if(reduced||saveData||!("IntersectionObserver" in window))return;
- var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
-  if(e.isIntersecting){var s=v.querySelector("source[data-src]");if(s){s.src=s.dataset.src;s.removeAttribute("data-src");v.load();}v.play().catch(function(){});}
-  else{v.pause();}
- });},{threshold:.35});
- document.querySelectorAll("video[data-video-lazy]").forEach(function(v){io.observe(v);});
- document.addEventListener("visibilitychange",function(){if(document.hidden)document.querySelectorAll("video[data-video-lazy]").forEach(function(v){v.pause();});});
+ var lang=(document.documentElement.lang||"es").slice(0,2)==="en";
+ document.querySelectorAll("video[data-video-lazy]").forEach(function(v){
+  v.muted=true;v.defaultMuted=true;v.setAttribute("muted","");v.playsInline=true;
+  var btn=document.createElement("button");btn.type="button";btn.className="video-play";
+  btn.textContent=lang?"\u25B6 Play video":"\u25B6 Ver video";
+  btn.setAttribute("aria-label",btn.textContent);btn.hidden=true;
+  if(v.parentNode)v.parentNode.appendChild(btn);
+  function load(){if(!v.src&&v.dataset.src){v.src=v.dataset.src;v.load();}}
+  function showBtn(){if(v.paused)btn.hidden=false;}
+  function tryPlay(){load();v.muted=true;var p=v.play();if(p&&p.catch)p.catch(showBtn);setTimeout(showBtn,1200);}
+  btn.addEventListener("click",function(){btn.hidden=true;tryPlay();});
+  v.addEventListener("playing",function(){btn.hidden=true;});
+  v.addEventListener("error",showBtn,true);
+  if(reduced||saveData){btn.hidden=false;return;}
+  if(!("IntersectionObserver" in window)){tryPlay();return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+   if(e.isIntersecting)tryPlay();else v.pause();
+  });},{threshold:.15,rootMargin:"120px 0px"});
+  io.observe(v);
+ });
+ document.addEventListener("visibilitychange",function(){
+  document.querySelectorAll("video[data-video-lazy]").forEach(function(v){
+   if(document.hidden)v.pause();
+   else if(v.src&&v.getBoundingClientRect().bottom>0&&v.getBoundingClientRect().top<innerHeight){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});}
+  });
+ });
 })();
-
 
 // Títulos transformer: letras que llegan de atrás hacia enfrente al hacer scroll
 (function(){

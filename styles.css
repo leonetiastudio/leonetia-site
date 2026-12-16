@@ -143,3 +143,8 @@ h1,h2{text-wrap:balance}
  @keyframes scrollBar{to{transform:scaleX(1)}}
 }
 @media(prefers-reduced-motion:reduce){body::before{animation:none;transform:scaleX(0)}}
+
+/* Video iPad/móvil: botón tap si autoplay bloqueado */
+.hero-media,.persuasion-media{position:relative}
+.video-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;border:0;border-radius:999px;padding:.85rem 1.4rem;background:var(--lime,#d8ff68);color:var(--ink,#1f3d37);font:700 1rem/1 var(--grot,sans-serif);box-shadow:0 10px 30px rgba(0,0,0,.28);cursor:pointer;min-height:48px}
+.video-play[hidden]{display:none}
