@@ -83,8 +83,9 @@ h1{font-size:clamp(2.7rem,6.2vw,5.2rem)}h2{font-size:clamp(2rem,4.2vw,3.4rem)}h3
 .reveal.in{opacity:1;transform:none}
 .card,.show-item{transition:transform .35s ease,background .3s ease,box-shadow .35s ease}
 .card:hover,.show-item:hover{transform:translateY(-6px)}
-.chip[data-group="giro"]{display:inline-flex;flex-direction:column;align-items:center;gap:.35rem;border-radius:12px;padding:.4rem .4rem .55rem;width:84px;text-align:center;font-size:.85rem}
-.chip[data-group="giro"] img{width:64px;height:48px;object-fit:cover;border-radius:8px}
+.chip[data-group="giro"]{display:inline-flex;flex-direction:column;align-items:center;gap:.35rem;border-radius:12px;padding:.4rem .4rem .55rem;width:108px;text-align:center;font-size:.78rem;line-height:1.15}
+.chip[data-group="giro"] span{max-width:100%;overflow-wrap:break-word}
+.chip[data-group="giro"] img{width:72px;height:54px;object-fit:cover;border-radius:8px}
 .chip[data-group="giro"][aria-pressed="true"]{box-shadow:0 7px 0 var(--lime)}
 .steps{list-style:none;padding:0;margin:0}
 .steps li{display:grid;gap:.55rem;align-content:start}
