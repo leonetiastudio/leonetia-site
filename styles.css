@@ -163,3 +163,22 @@ h1,h2{text-wrap:balance}
 .hero-media,.persuasion-media{position:relative}
 .video-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;border:0;border-radius:999px;padding:.85rem 1.4rem;background:var(--lime,#d8ff68);color:var(--ink,#1f3d37);font:700 1rem/1 var(--grot,sans-serif);box-shadow:0 10px 30px rgba(0,0,0,.28);cursor:pointer;min-height:48px}
 .video-play[hidden]{display:none}
+
+/* Nav móvil 2026-12-19: menú de servicios bajo 900px (antes .main-nav se ocultaba sin alternativa) */
+.mobile-menu{display:none}
+@media(max-width:900px){
+ .mobile-menu{display:block;position:relative}
+ .mobile-menu summary{display:flex;align-items:center;min-height:44px;padding:.5rem .95rem;border:1.5px solid var(--ink);border-radius:99px;background:var(--paper);font-family:var(--grot);font-weight:700;cursor:pointer;list-style:none}
+ .mobile-menu summary::-webkit-details-marker{display:none}
+ .mobile-menu summary:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+ .mobile-menu[open] summary{background:var(--lime)}
+ .mobile-drop{position:absolute;right:0;top:calc(100% + .7rem);z-index:60;display:grid;min-width:min(78vw,320px);padding:.6rem;background:var(--paper);border:1px solid var(--line);border-radius:1rem;box-shadow:0 24px 50px #1f3d3722}
+ .mobile-drop a{display:flex;align-items:center;min-height:44px;padding:.55rem .8rem;border-radius:.6rem;text-decoration:none;font-family:var(--grot);font-weight:600}
+ .mobile-drop a:hover,.mobile-drop a:focus-visible{background:var(--sage)}
+ .header-actions{gap:.6rem}
+}
+@media(max-width:560px){
+ /* El WhatsApp flotante y el CTA del hero conservan la conversión; el botón del header sale para que logo+menú+idioma quepan sin desborde */
+ .header-actions .btn{display:none}
+ .site-header{gap:.8rem}
+}

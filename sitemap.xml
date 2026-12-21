@@ -30,8 +30,9 @@
   <url>
     <loc>https://leonetia.com/video-y-redes/</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/video-y-redes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/video-and-social/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/video-y-redes/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -95,5 +96,14 @@
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/video-and-social/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/video-y-redes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/video-and-social/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/video-y-redes/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
