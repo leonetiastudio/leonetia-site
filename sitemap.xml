@@ -201,4 +201,58 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://leonetia.com/soluciones/belleza/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/belleza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/beauty-salons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/belleza/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/solutions/beauty-salons/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/belleza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/beauty-salons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/belleza/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/soluciones/restaurantes/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/restaurantes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/restaurantes/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/solutions/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/restaurantes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/restaurantes/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/soluciones/consultorios/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/consultorios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/clinics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/consultorios/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/solutions/clinics/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/consultorios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/clinics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/consultorios/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
