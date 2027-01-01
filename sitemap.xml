@@ -5,254 +5,195 @@
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/paginas-web/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/paginas-web/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/web-design/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/paginas-web/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/sistemas-para-negocios/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/sistemas-para-negocios/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/business-systems/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/sistemas-para-negocios/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/video-y-redes/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/video-y-redes/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/video-and-social/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/video-y-redes/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/stands-cdmx/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/stands-cdmx/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/exhibition-stands-mexico-city/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/stands-cdmx/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/promocionales-cdmx/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/promocionales-cdmx/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/promotional-products-mexico-city/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/promocionales-cdmx/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/contacto/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/contacto/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/contacto/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/en/web-design/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/paginas-web/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/web-design/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/paginas-web/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/en/business-systems/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/sistemas-para-negocios/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/business-systems/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/sistemas-para-negocios/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/en/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/contacto/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/contacto/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/en/video-and-social/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/video-y-redes/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/video-and-social/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/video-y-redes/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://leonetia.com/aplicaciones/</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/aplicaciones/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/apps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/aplicaciones/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/contacto/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/diseno-y-posts/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/diseno-y-posts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/design-and-posts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/diseno-y-posts/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/"/>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://leonetia.com/en/apps/</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/aplicaciones/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/apps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/aplicaciones/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://leonetia.com/impresos-cdmx/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/impresos-cdmx/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/printing-mexico-city/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/impresos-cdmx/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://leonetia.com/en/business-systems/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/sistemas-para-negocios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/business-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/sistemas-para-negocios/"/>
+    <lastmod>2027-01-01</lastmod>
   </url>
-
   <url>
-    <loc>https://leonetia.com/diseno-y-posts/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/diseno-y-posts/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/design-and-posts/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/diseno-y-posts/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://leonetia.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/contacto/"/>
+    <lastmod>2027-01-01</lastmod>
   </url>
-
   <url>
     <loc>https://leonetia.com/en/design-and-posts/</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/diseno-y-posts/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/design-and-posts/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/diseno-y-posts/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://leonetia.com/productos-digitales/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/productos-digitales/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/digital-products/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/productos-digitales/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://leonetia.com/en/digital-products/</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/productos-digitales/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/digital-products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/productos-digitales/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://leonetia.com/en/exhibition-stands-mexico-city/</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/stands-cdmx/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/exhibition-stands-mexico-city/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/stands-cdmx/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/en/promotional-products-mexico-city/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/promocionales-cdmx/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/promotional-products-mexico-city/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/promocionales-cdmx/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://leonetia.com/en/printing-mexico-city/</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/impresos-cdmx/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/printing-mexico-city/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/impresos-cdmx/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://leonetia.com/soluciones/belleza/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/belleza/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/beauty-salons/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/belleza/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://leonetia.com/en/promotional-products-mexico-city/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/promocionales-cdmx/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/promotional-products-mexico-city/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/promocionales-cdmx/"/>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://leonetia.com/en/solutions/beauty-salons/</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/belleza/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/beauty-salons/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/belleza/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/soluciones/restaurantes/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/restaurantes/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/restaurants/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/restaurantes/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/en/solutions/restaurants/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/restaurantes/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/restaurants/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/restaurantes/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://leonetia.com/soluciones/consultorios/</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/consultorios/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/clinics/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/consultorios/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://leonetia.com/en/solutions/clinics/</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/consultorios/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/clinics/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/consultorios/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/solutions/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/restaurantes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/restaurantes/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/video-and-social/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/video-y-redes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/video-and-social/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/video-y-redes/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/en/web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/paginas-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/paginas-web/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/impresos-cdmx/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/impresos-cdmx/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/printing-mexico-city/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/impresos-cdmx/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/paginas-web/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/paginas-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/paginas-web/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/productos-digitales/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/productos-digitales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/digital-products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/productos-digitales/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/promocionales-cdmx/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/promocionales-cdmx/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/promotional-products-mexico-city/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/promocionales-cdmx/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/sistemas-para-negocios/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/sistemas-para-negocios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/business-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/sistemas-para-negocios/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/soluciones/belleza/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/belleza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/beauty-salons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/belleza/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/soluciones/consultorios/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/consultorios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/clinics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/consultorios/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/soluciones/restaurantes/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/soluciones/restaurantes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/solutions/restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/soluciones/restaurantes/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/stands-cdmx/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/stands-cdmx/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/exhibition-stands-mexico-city/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/stands-cdmx/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://leonetia.com/video-y-redes/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://leonetia.com/video-y-redes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonetia.com/en/video-and-social/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonetia.com/video-y-redes/"/>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
